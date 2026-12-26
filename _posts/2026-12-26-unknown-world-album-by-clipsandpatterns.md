@@ -18,3 +18,7 @@ The album is 100% clean from AI.
 Producing it was both challenging and fun and I'm glad I could finally get it out.
 
 Thanks for the publishing goes to Sergey Bezrukov's label "Cake Music".
+
+Ah and the cover! If you are old enough you will know which game has inspired it.
+
+If you are not, it's [Elite](https://en.wikipedia.org/wiki/Elite_(video_game)), which was basically entire world full of stars, apparently intelligent agents and real 3D graphics... all running on a 48kb RAM computer!
