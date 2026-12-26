@@ -10,6 +10,19 @@ If you are a producer, vocalist, songwriter, we can do stuff together! Starting 
 
 ## Releases
 
+### Unknown World (Cake Music, 2026)
+
+New release at Cake Music.
+
+1. Still Awake
+2. Unknown World
+3. Somewhat Happy
+4. Inner Self
+5. Somewhat Happy (Acoustic Version)
+
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/1lGvjlBZeMijKS7QLLgfqa?utm_source=generator&si=08a4f50ec1ff4c1f" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
 ### Shiny Glamorous Life (Cake Music, 2025)
 New release at Cake Music. Two electronic tracks:
 
