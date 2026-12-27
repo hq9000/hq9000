@@ -3,7 +3,7 @@ layout: post
 title: "A new album released - Unknown World by ClipsAndPatterns"
 ---
 
-A new album titled "Unknown World" has been released by me today as usual under the of ClipsAndPatterns.
+A new album titled "Unknown World" has been released by me today as usual under the name of [ClipsAndPatterns](https://grechin.org/clipsandpatterns.html).
 
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/1lGvjlBZeMijKS7QLLgfqa?utm_source=generator&si=08a4f50ec1ff4c1f" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
