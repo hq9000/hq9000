@@ -11,7 +11,7 @@ What is special about it is that it's a collection of songs with lead vocal done
 
 For this I used a wonderful freebie named ["Alter Ego"](https://www.plogue.com/products/alter-ego.html) that allows creating old-school synthesized vocals with decent number of parameters you can tweak. Do they sound realistic or on par with AI-generated vocals? Of course not! THAT's why I loved them.
 
-The album features space exploration themes such as "traveling for years and years.... as the only member of a crew of a spaceship" and still be "somewhat happy" (track: "Somewhat Happy"), facing an alien civilization (track: "Unknown World"), contemplating the inner world of an explorer (track: "Inner self") or sinking into hibernation (track: "Still Awake") - this one was by the way inspired by my own experience with narcose due to a minor surgery I had a few years ago.
+The album features space exploration themes such as "traveling for years and years.... as the only member of a crew of a spaceship" and still being "somewhat happy" (track: "Somewhat Happy"), facing an alien civilization (track: "Unknown World"), contemplating the inner world of an explorer (track: "Inner self") or sinking into hibernation (track: "Still Awake") - this one was by the way inspired by my own experience with narcose due to a minor surgery I had a few years ago.
 
 The album is 100% clean from AI.
 
